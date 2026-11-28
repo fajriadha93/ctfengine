@@ -1,0 +1,5 @@
+source: docker
+container_name:
+ - ctf-waf
+labels:
+  type: nginx
